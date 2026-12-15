@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "mateo-finance": {
+      "type": "streamable-http",
+      "url": "https://app.mateofinance.com/mcp",
+      "oauth": {
+        "scopes": "finance.read categories.write"
+      }
+    }
+  }
+}
