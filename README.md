@@ -19,6 +19,20 @@ Plugin de **Mateo Finance** para **Claude Code**, **Claude.ai** y **Claude Deskt
 | `mateo-financial-goal` | Pedir y guardar la meta de dinero del usuario |
 | `mateo-proactive-updates` | Resúmenes periódicos con tareas programadas de Claude |
 
+## Qué puedo preguntar (ejemplos para copiar y pegar)
+
+Mateo es **solo lectura e informativo**: resume **tus** saldos y movimientos, no mueve plata, no paga cuentas y **no** recomienda inversiones ni créditos. Los gastos e ingresos “reales” excluyen traspasos entre tus cuentas y giros de línea.
+
+Guía completa en la skill `mateo-finance-guide`: [`skills/mateo-finance-guide/references/que-puedo-preguntar.md`](skills/mateo-finance-guide/references/que-puedo-preguntar.md).
+
+| Caso de uso | Ejemplo (copia y pega) |
+| --- | --- |
+| Resumen del mes e ingreso real | `¿Cuánto llevo de ingreso real y de gastos este mes en CLP, sin contar traspasos entre mis cuentas ni giros de línea?` |
+| Gastos por categoría y comercios | `Muéstrame en qué gasté este mes por categoría y compáralo con el mes pasado.` |
+| Tarjetas de crédito | `¿Cuánto debo en mis tarjetas hoy y cuánto cupo me queda, por tarjeta y moneda?` |
+| Presupuesto y próximos pagos | `¿Qué pagos vencen en los próximos 7 días?` |
+| Movimientos y alertas | `Busca cobros duplicados o muy parecidos en los últimos 30 días y muéstrame suscripciones recurrentes.` |
+
 ## Instalación
 
 ### Claude Code (plugin + MCP)
@@ -63,7 +77,7 @@ Las skills del repositorio **no se sincronizan solas** desde el directorio públ
    - Opción A (Claude Code): instala el plugin como arriba; las skills viven en `skills/` del repo.
    - Opción B (manual): en Claude.ai, sube o crea skills a partir de cada `skills/<nombre>/SKILL.md` (formato Agent Skills con front matter `name` y `description`). Mantén las referencias de `mateo-finance-guide/references/` accesibles si el producto lo permite, o incorpora el contenido esencial en el cuerpo de la skill.
 
-3. Prueba con un prompt como: *“Dame mi resumen de cuentas con Mateo Finance.”*
+3. Prueba con un prompt como: *“Dame mi resumen de cuentas con Mateo Finance.”* o cualquiera de la tabla [Qué puedo preguntar](#qué-puedo-preguntar-ejemplos-para-copiar-y-pegar).
 
 Mateo Finance está en **beta cerrada**: se necesita invitación para crear cuenta.
 
